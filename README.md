@@ -13,7 +13,7 @@ The notebook is structured so you can follow either thread independently, or the
 
 ## What's in this repo
 
-- [`qwen_lora_finetuning_demo.ipynb`](./qwen_lora_finetuning_demo.ipynb) — the complete notebook, ready to run in Google Colab (free T4 GPU tier is sufficient)
+- [`lora_finetuning_demo.ipynb`](./lora_finetuning_demo.ipynb) — the complete notebook, ready to run in Google Colab (free T4 GPU tier is sufficient)
 
 ## Full walkthrough
 
