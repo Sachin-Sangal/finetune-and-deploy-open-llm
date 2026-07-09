@@ -54,10 +54,6 @@ Most fine-tuning tutorials show code without explaining *why* each step exists. 
 
 This is a learning-focused demo, not a production-optimized pipeline. The training dataset used is a small, general-purpose instruction dataset — not curated specifically for the target task — which is itself a deliberate lesson in the notebook: **fine-tuning results are only as good as how well your dataset matches your actual target task.**
 
-## License
 
-This notebook is shared for educational purposes. The base model (Qwen2.5-Coder-1.5B-Instruct) is licensed under Apache 2.0 by Alibaba Cloud.
 
----
 
-*If you found this useful or have questions, feel free to connect on [LinkedIn] or open an issue on this repo.*
